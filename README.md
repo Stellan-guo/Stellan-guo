@@ -1,10 +1,10 @@
-- 👋 Hi, I’m @GlenGuo
-- 👀 I’m interested in learning Algorithms and Projects
-- 🌱 I’m currently learning Java
-- 💞️ I am looking for a job to improve my skills
-- 📫 How to reach me guoling0115@163.com
-- 😄 Pronouns: Hope will make you invincible
-- ⚡ Fun fact: I am a sophomore student
+- 👋 Hi, I'm Stellan
+- 👀 I'm interested in learning AI projects
+- 🌱 I'm currently learning how to VibeCoding
+- 💞️ Trying to create something with AI
+- 📫 Contact me: lingg6010@gmail.com
+- 😄 Pronouns: Hope we can improve together
+- ⚡ Fun fact: I'm a working professional
 
 <!---
 GlenGuo0115/GlenGuo0115 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
